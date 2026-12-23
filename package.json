@@ -5,7 +5,7 @@
   "description": "Upload invoices and purchase orders, extract structured data, validate it, and review it.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/azra212/Invoice-Parser.git"
+    "url": "https://github.com/Deekshitha555/smartdocs.git"
   },
   "type": "module",
   "engines": {

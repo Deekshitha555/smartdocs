@@ -29,7 +29,7 @@ The project is an npm workspace with a React 19/Vite frontend, an Express/TypeSc
 
 ### Windows local setup
 
-Open PowerShell in the `Invoice-Parser` project root:
+Open PowerShell in the `smartdocs` project root:
 
 ```powershell
 Copy-Item .env.example .env
@@ -108,7 +108,7 @@ Manual local checks for five synthetic TXT invoices are summarized in the [verif
 
 ## How I used AI tools
 
-OpenAI ChatGPT/Codex was used to audit the existing repository, troubleshoot the local setup, make small proxy/logging/review-interface changes, and draft sample invoices and documentation. I reviewed the resulting changes and manually checked the invoice examples in the running UI. The application includes a Gemini API integration for runtime PDF/image extraction; that path needs its own recorded live verification. The AI conversation/transcript should be attached to the submission as requested by SmartDocs.
+OpenAI ChatGPT/Codex was used to audit the existing repository, troubleshoot the local setup, make small proxy/logging/review-interface changes, and draft sample invoices and documentation. I reviewed the resulting changes and manually checked the invoice examples in the running UI. The application includes a Gemini API integration for runtime PDF/image extraction; that path needs its own recorded live verification. The AI conversation/transcript should be attached to the submission as requested by the hiring team.
 
 ## Questions & Assumptions
 
