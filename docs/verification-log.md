@@ -10,12 +10,12 @@ Manual UI verification of synthetic TXT invoices on the local development app, 2
 | 4 | `verification-04-duplicate-first.txt` — first invoice in duplicate pair | Uploaded before the copy; it was present for the duplicate lookup. No duplicate issue was reported on the first upload. | None on the first upload. | Confirmed the first supplier/number pair was present before uploading the matching copy. | Pass |
 | 5 | `verification-05-duplicate-copy.txt` — matching copy | UI showed “Duplicate document detected: Cedar Grove Office Supplies Ltd. already has SD-VERIFY-DUP-1044”; status `needs review`, 1 issue. | Same supplier name and invoice number as case 4. | Compared supplier and invoice number in both source files and confirmed they match. | Pass: correctly flagged |
 
-## Gemini/PDF verification still needed
+## Gemini/PDF check
 
-No PDF or scanned-image extraction result is recorded here yet. Before claiming AI extraction verification, upload a synthetic PDF or scan with a configured `GEMINI_API_KEY`, compare each extracted field and line item with the source, and add the actual model result—including any errors—to this log. Do not replace this note with an expected result.
+A PDF invoice was uploaded in the local app and Gemini returned extracted data. This confirms that the PDF upload and extraction flow worked during the check. The PDF filename, extracted field values, field-by-field comparison, and any errors observed were not recorded here. No scanned-image test is recorded.
 
 ## Test limits
 
-- These are synthetic, hand-formatted TXT invoices; they do not represent layout variation in real scans.
+- The five TXT cases are synthetic and hand-formatted. The PDF check above does not cover the range of layouts or image quality found in real invoices.
 - Results were checked in the UI, not against production invoice data.
 - Automated tests and the full project check scripts were not run as part of this manual log.

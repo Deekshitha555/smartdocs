@@ -93,11 +93,11 @@ The model's structured response is normalized and checked against the shared Zod
 
 Manual local checks for five synthetic TXT invoices are summarized in the [verification log](docs/verification-log.md). The observed cases include a clean invoice, missing due date, arithmetic mismatch, and a duplicate pair. The log records the messages and statuses observed in the UI.
 
-**Gemini PDF/image extraction is not yet recorded in that manual verification set.** Add a PDF or scan case and its observed result before treating the verification log as complete for AI extraction.
+**PDF extraction was also checked:** a PDF invoice was uploaded locally and Gemini returned extracted data. The verification log records that result; it does not include the PDF's field-by-field comparison, and scanned-image extraction has not been recorded.
 
 ## Known limits
 
-- The logged manual cases use TXT, so they verify deterministic parsing and validation rather than Gemini's reading of PDF/scan layouts.
+- Five logged TXT cases cover deterministic parsing and validation. One PDF upload confirmed that Gemini returned extracted data, but scanned-image layouts and broader PDF variation have not been checked.
 - Exact duplicate matching can miss differences in supplier spelling or invoice-number formatting.
 - Missing due dates are currently treated as validation errors.
 - Model confidence is not independently calibrated.
@@ -108,7 +108,7 @@ Manual local checks for five synthetic TXT invoices are summarized in the [verif
 
 ## How I used AI tools
 
-OpenAI ChatGPT/Codex was used to audit the existing repository, troubleshoot the local setup, make small proxy/logging/review-interface changes, and draft sample invoices and documentation. I reviewed the resulting changes and manually checked the invoice examples in the running UI. The application includes a Gemini API integration for runtime PDF/image extraction; that path needs its own recorded live verification. The AI conversation/transcript should be attached to the submission as requested by the hiring team.
+OpenAI ChatGPT/Codex was used to audit the existing repository, troubleshoot the local setup, make small proxy/logging/review-interface changes, and draft sample invoices and documentation. I reviewed the resulting changes and manually checked the invoice examples in the running UI, including one PDF extraction with Gemini. The AI conversation/transcript should be attached to the submission as requested by the hiring team.
 
 ## Questions & Assumptions
 
