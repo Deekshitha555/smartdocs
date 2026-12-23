@@ -1,0 +1,42 @@
+{
+  "name": "invoice-parser",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Upload invoices and purchase orders, extract structured data, validate it, and review it.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/azra212/Invoice-Parser.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,magenta \"npm run dev -w @invoice-parser/api\" \"npm run dev -w @invoice-parser/web\"",
+    "build": "npm run build -w @invoice-parser/web",
+    "start": "npm run start -w @invoice-parser/api",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "npm run typecheck -w @invoice-parser/shared && npm run typecheck -w @invoice-parser/api && npm run typecheck -w @invoice-parser/web",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "eval": "tsx scripts/eval-extraction.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "concurrently": "^9.2.1",
+    "eslint": "^9.39.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "globals": "^16.5.0",
+    "prettier": "^3.6.2",
+    "typescript": "~5.8.2",
+    "typescript-eslint": "^8.46.4",
+    "vitest": "^4.1.5"
+  }
+}

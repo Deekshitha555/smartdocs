@@ -1,0 +1,15 @@
+Invoice SD-TEST-2026-001
+
+Supplier: Cedar Grove Office Supplies Ltd.
+Invoice Number: SD-TEST-2026-001
+Issue Date: 2026-12-15
+Due Date: 2027-01-14
+Currency: USD
+
+Description | Qty | Unit Price | Amount
+Recycled printer paper boxes | 2 | 125.00 | 250.00
+Black toner cartridges | 3 | 16.00 | 48.00
+
+Subtotal: 298.00
+Tax: 23.84
+Total: 321.84 USD

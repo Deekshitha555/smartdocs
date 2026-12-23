@@ -1,0 +1,14 @@
+Invoice SD-VERIFY-DUP-1044
+
+Supplier: Cedar Grove Office Supplies Ltd.
+Invoice Number: SD-VERIFY-DUP-1044
+Issue Date: 2026-12-13
+Due Date: 2027-01-12
+Currency: USD
+
+Description | Qty | Unit Price | Amount
+Desk organizers | 2 | 100.00 | 200.00
+
+Subtotal: 200.00
+Tax: 16.00
+Total: 216.00 USD

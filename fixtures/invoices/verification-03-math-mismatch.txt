@@ -1,0 +1,15 @@
+Invoice SD-VERIFY-1003
+
+Supplier: Westside Maintenance Co.
+Invoice Number: SD-VERIFY-1003
+Issue Date: 2026-12-12
+Due Date: 2027-01-11
+Currency: USD
+
+Description | Qty | Unit Price | Amount
+Heating system inspection | 2 | 40.00 | 80.00
+Replacement filter | 1 | 20.00 | 20.00
+
+Subtotal: 95.00
+Tax: 7.60
+Total: 102.60 USD

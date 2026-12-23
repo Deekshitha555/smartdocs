@@ -1,0 +1,13 @@
+Invoice SD-VERIFY-1002
+
+Supplier: Harbor Cleaning Services
+Invoice Number: SD-VERIFY-1002
+Issue Date: 2026-12-11
+Currency: USD
+
+Description | Qty | Unit Price | Amount
+Office cleaning visit | 4 | 100.00 | 400.00
+
+Subtotal: 400.00
+Tax: 32.00
+Total: 432.00 USD

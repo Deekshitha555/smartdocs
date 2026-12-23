@@ -1,0 +1,15 @@
+Invoice SD-VERIFY-1001
+
+Supplier: Maple Street Stationery Ltd.
+Invoice Number: SD-VERIFY-1001
+Issue Date: 2026-12-10
+Due Date: 2027-01-09
+Currency: USD
+
+Description | Qty | Unit Price | Amount
+A4 copy paper boxes | 2 | 45.00 | 90.00
+Toner cartridge | 1 | 60.00 | 60.00
+
+Subtotal: 150.00
+Tax: 12.00
+Total: 162.00 USD
